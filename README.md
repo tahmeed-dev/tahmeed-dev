@@ -1,3 +1,5 @@
+<img width="618" height="286" alt="01_PixelGrafix_Studio_Cover" src="https://github.com/user-attachments/assets/b6613a45-959b-49e5-97bb-8dcb37a2ccee" />
+<img width="618" height="286" alt="01_PixelGrafix_Studio_Cover" src="https://github.com/user-attachments/assets/fc3b0d3a-c903-4b18-afe1-410d456869a9" />
 <h1 align="center">Hi there, I'm Tahmeed Hossain 👋</h1>
 <h3 align="center">CST Student | Aspiring Software Engineer | Cybersecurity Enthusiast</h3>
 
